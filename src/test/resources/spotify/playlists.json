@@ -1,0 +1,9 @@
+{
+  "items": [
+    {"id": "p1", "uri": "spotify:playlist:p1", "name": "Gym", "images": [{"url": "https://mosaic.scdn.co/p1", "width": null, "height": null}], "tracks": {"total": 12}},
+    null,
+    {"id": "p2", "uri": "spotify:playlist:p2", "name": "Empty", "images": null, "tracks": {"total": 0}},
+    {"id": "p3", "uri": "spotify:playlist:p3", "name": "New Shape", "images": [], "items": {"total": 7}}
+  ],
+  "total": 3
+}

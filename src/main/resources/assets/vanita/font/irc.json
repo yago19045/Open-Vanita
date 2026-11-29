@@ -1,0 +1,5 @@
+{
+  "providers": [
+    { "type": "bitmap", "file": "vanita:font/irc_moon.png", "height": 9, "ascent": 7, "chars": [""] }
+  ]
+}

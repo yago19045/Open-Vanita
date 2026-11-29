@@ -1,0 +1,8 @@
+{
+  "device": {"id": "d2", "name": "Phone", "volume_percent": null},
+  "shuffle_state": false,
+  "repeat_state": "off",
+  "progress_ms": null,
+  "item": null,
+  "is_playing": false
+}

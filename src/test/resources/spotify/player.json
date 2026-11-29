@@ -1,0 +1,26 @@
+{
+  "device": {"id": "d1", "is_active": true, "name": "DESKTOP-PC", "type": "Computer", "volume_percent": 64},
+  "shuffle_state": true,
+  "repeat_state": "context",
+  "timestamp": 1700000000000,
+  "context": {"type": "playlist", "uri": "spotify:playlist:p1"},
+  "progress_ms": 61000,
+  "item": {
+    "type": "track",
+    "id": "t1",
+    "uri": "spotify:track:t1",
+    "name": "Midnight City",
+    "duration_ms": 243000,
+    "artists": [{"name": "M83"}, {"name": "Guest"}],
+    "album": {
+      "name": "Hurry Up, We're Dreaming",
+      "images": [
+        {"url": "https://i.scdn.co/image/640", "width": 640, "height": 640},
+        {"url": "https://i.scdn.co/image/300", "width": 300, "height": 300},
+        {"url": "https://i.scdn.co/image/64", "width": 64, "height": 64}
+      ]
+    }
+  },
+  "currently_playing_type": "track",
+  "is_playing": true
+}

@@ -1,0 +1,16 @@
+{
+  "device": {"name": "Phone", "volume_percent": 30},
+  "shuffle_state": false,
+  "repeat_state": "track",
+  "progress_ms": 5000,
+  "item": {
+    "type": "episode",
+    "id": "e1",
+    "uri": "spotify:episode:e1",
+    "name": "Episode One",
+    "duration_ms": 3600000,
+    "images": [{"url": "https://i.scdn.co/image/ep640", "width": 640, "height": 640}],
+    "show": {"name": "The Show"}
+  },
+  "is_playing": true
+}

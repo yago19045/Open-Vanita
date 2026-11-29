@@ -1,0 +1,8 @@
+{
+  "tracks": {
+    "items": [
+      {"type": "track", "id": "s1", "uri": "spotify:track:s1", "name": "Found", "duration_ms": 1, "artists": [{"name": "Band"}], "album": {"images": [{"url": "https://i.scdn.co/image/s300", "width": 300, "height": 300}]}},
+      {"type": "track", "id": "s2", "uri": "spotify:track:s2", "name": "Also", "duration_ms": 2, "artists": [], "album": {"images": []}}
+    ]
+  }
+}

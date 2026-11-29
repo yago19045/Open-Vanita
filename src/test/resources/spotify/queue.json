@@ -1,0 +1,8 @@
+{
+  "currently_playing": {"type": "track", "id": "t1", "uri": "spotify:track:t1", "name": "Now", "duration_ms": 1000, "artists": [{"name": "A"}], "album": {"images": []}},
+  "queue": [
+    {"type": "track", "id": "t2", "uri": "spotify:track:t2", "name": "Next One", "duration_ms": 2000, "artists": [{"name": "B"}], "album": {"images": [{"url": "https://i.scdn.co/image/b64", "width": 64, "height": 64}]}},
+    null,
+    {"type": "episode", "id": "e2", "uri": "spotify:episode:e2", "name": "Talk", "duration_ms": 3000, "images": [], "show": {"name": "Pod"}}
+  ]
+}

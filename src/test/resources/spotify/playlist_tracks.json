@@ -1,0 +1,7 @@
+{
+  "items": [
+    {"added_at": "2024-01-01T00:00:00Z", "track": {"type": "track", "id": "a", "uri": "spotify:track:a", "name": "First", "duration_ms": 100, "artists": [{"name": "X"}], "album": {"images": []}}},
+    {"added_at": "2024-01-02T00:00:00Z", "track": null},
+    {"added_at": "2024-01-03T00:00:00Z", "item": {"type": "track", "id": "b", "uri": "spotify:track:b", "name": "Second", "duration_ms": 200, "artists": [{"name": "Y"}], "album": {"images": []}}}
+  ]
+}

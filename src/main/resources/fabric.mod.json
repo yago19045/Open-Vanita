@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "${id}",
+	"version": "${version}",
+	"name": "${name}",
+	"description": "Vanita, a Minecraft 26.3 client.",
+	"authors": [ "Vanita" ],
+	"contributors": [ "maybelilim (favelayaw base)" ],
+	"license": "MIT",
+	"icon": "assets/vanita/textures/client/icon/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [ "vanita.client.EntryPoint" ]
+	},
+	"mixins": [ "vanita.mixins.json" ],
+	"accessWidener": "vanita.accesswidener",
+	"depends": {
+		"fabricloader": ">=${loader_version}",
+		"minecraft": "~${minecraft}",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

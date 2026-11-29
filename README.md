@@ -3,11 +3,11 @@
 Open-source Minecraft 26.3 Fabric Client.
 
 ## Features
-- Complete GrimV3 AntiCheat engine port
-- Over 140+ modules across Combat, Movement, Render, Player, and Misc
-- Built-in Casino & Mini-games: Blackjack, Uno, Poker, Truco, Domino
-- Native Modern GUI & HUD
-- Unobfuscated & fully open source
+- a complete hachimi skid lol
+- minigames for play on pvp
+
+## Download
+Grab the pre-compiled JAR from the [Releases](https://github.com/yago19045/Open-Vanita/releases) tab (`OpenVanita-1.0.jar`) and drop it into your `.minecraft/mods/` folder.
 
 ## Building
 Requires **Java 25** (JDK 25+).

@@ -39,7 +39,10 @@ replay_*.log
 *.hprof
 *.jfr
 
-# local scratch
+# releases & scripts
+release/
+push.bat
+*.jar
 
 .gradle-user-home/
 .gradle-jdk21/
